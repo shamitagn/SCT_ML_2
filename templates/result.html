@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prediction Result</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📊 Prediction Result</h1>
+    <p>The customer belongs to <b>Cluster {{ cluster }}</b>.</p>
+
+    <img src="{{ url_for('static', filename='prediction_chart.png') }}" alt="Prediction Chart" class="chart-img">
+
+    <div class="buttons">
+      <a href="/form"><button>Predict Again</button></a>
+      <a href="/history"><button>View History</button></a>
+      <a href="/"><button>Home</button></a>
+    </div>
+  </div>
+</body>
+</html>

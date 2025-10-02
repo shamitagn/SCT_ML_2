@@ -1,0 +1,85 @@
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: #1e1e2f;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 15px #7d4cdb;
+  max-width: 700px;
+  width: 90%;
+}
+
+h1 {
+  color: #bb86fc;
+  margin-bottom: 20px;
+}
+
+p {
+  color: #e0e0e0;
+}
+
+button {
+  background: #7d4cdb;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+button:hover {
+  background: #9b6df0;
+}
+
+input {
+  padding: 10px;
+  margin: 10px 0;
+  width: 80%;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #bb86fc;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th, table td {
+  border: 1px solid #444;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #2a2a40;
+  color: #bb86fc;
+}
+
+.chart-img, .image-box img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 0 10px #7d4cdb;
+}

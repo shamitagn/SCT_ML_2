@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Clusters</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🛍 Customer Segmentation Clusters</h1>
+    <p>This scatter plot shows customer groups based on Annual Income & Spending Score.</p>
+
+    <div class="image-box">
+      <img src="{{ url_for('static', filename='clusters.png') }}" alt="Customer Clusters">
+    </div>
+
+    <a href="/"><button>Back to Home</button></a>
+  </div>
+</body>
+</html>
